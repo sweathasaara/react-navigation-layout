@@ -1,0 +1,32 @@
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+
+  padding: 20px;
+}
+
+.menu-item {
+  padding: 12px;
+  cursor: pointer;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  background-color: #ddd;
+}
+
+.submenu {
+  margin-left: 20px;
+}
+
+.submenu-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.submenu-item:hover {
+  background-color: #ccc;
+}
